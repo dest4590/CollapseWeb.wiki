@@ -1,3 +1,3 @@
 Welcome to the CollapseWeb wiki!
 
-* Docker installation
+* [How to host CollapseWeb (Docker)](https://github.com/dest4590/CollapseWeb/wiki/CollapseWeb-Installation-(Docker))
